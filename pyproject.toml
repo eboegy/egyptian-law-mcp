@@ -7,9 +7,9 @@ name = "egyptian-law"
 version = "0.1.0a0"
 description = "Egyptian legislation, article by article, with an MCP server for AI assistants"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Ibrahim Ismail", url = "https://github.com/eboegy" }]
+authors = [{ name = "Ibrahim Ismail" }]
 keywords = ["egypt", "law", "legislation", "arabic", "mcp", "legal-tech"]
 classifiers = [
   "Development Status :: 3 - Alpha",
