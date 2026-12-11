@@ -1,0 +1,32 @@
+name: Wrong or missing text
+description: An article that reads wrong, or a law that should be in the corpus
+labels: ["corpus"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem
+      options:
+        - An article's text is wrong
+        - A law is missing
+        - An article is missing from a law
+        - The search does not find something it should
+    validations:
+      required: true
+  - type: input
+    id: instrument
+    attributes:
+      label: Instrument
+      placeholder: "cybercrime-175-2018"
+  - type: input
+    id: article
+    attributes:
+      label: Article number
+      placeholder: "7"
+  - type: textarea
+    id: detail
+    attributes:
+      label: What the official text says
+      description: Paste the wording from the official PDF, with the URL you took it from.
+    validations:
+      required: true

@@ -1,0 +1,130 @@
+[
+ {
+  "id": "cybercrime-175-2018",
+  "title_ar": "قانون مكافحة جرائم تقنية المعلومات",
+  "title_en": "Anti-Cyber and Information Technology Crimes Law",
+  "citation_ar": "قانون مكافحة جرائم تقنية المعلومات رقم 175 لسنة 2018",
+  "kind": "law",
+  "number": "175",
+  "year": 2018,
+  "status": "in force",
+  "publisher": "Official Gazette",
+  "source_url": "https://elec.eecourts.gov.eg/assets/laws/21-%20%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9%20%D8%AC%D8%B1%D8%A7%D8%A6%D9%85%20%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA.pdf",
+  "retrieved_at": "2026-12-11",
+  "extract": "ocr"
+ },
+ {
+  "id": "labour-12-2003",
+  "title_ar": "قانون العمل",
+  "title_en": "Labour Law",
+  "citation_ar": "قانون العمل رقم 12 لسنة 2003",
+  "kind": "law",
+  "number": "12",
+  "year": 2003,
+  "status": "in force",
+  "publisher": "Official Gazette",
+  "source_url": "https://www.eta.gov.eg/sites/default/files/2024-10/law-12-2003.pdf",
+  "retrieved_at": "2026-12-11",
+  "extract": "ocr",
+  "excluded": "repealed by law 14/2025; the official PDF on eta.gov.eg is a 20-page partial text of a 262-article law"
+ },
+ {
+  "id": "ip-82-2002",
+  "title_ar": "قانون حماية حقوق الملكية الفكرية",
+  "title_en": "Intellectual Property Rights Protection Law",
+  "citation_ar": "قانون حماية حقوق الملكية الفكرية رقم 82 لسنة 2002",
+  "kind": "law",
+  "number": "82",
+  "year": 2002,
+  "status": "in force",
+  "publisher": "Official Gazette",
+  "source_url": "https://elec.eecourts.gov.eg/assets/laws/9-%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%B1%D9%82%D9%85%2082%20%D9%84%D8%B3%D9%86%D8%A9%202002%D8%A8%D8%B4%D8%A3%D9%86%20%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%AD%D9%82%D9%88%D9%82%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A%D8%A9%20%D8%A7%D9%84%D9%81%D9%83%D8%B1%D9%8A%D8%A9.pdf",
+  "retrieved_at": "2026-12-11",
+  "extract": "ocr"
+ },
+ {
+  "id": "companies-159-1981",
+  "title_ar": "قانون شركات المساهمة وشركات التوصية بالأسهم والشركات ذات المسئولية المحدودة",
+  "title_en": "Joint Stock Companies, Partnerships Limited by Shares and Limited Liability Companies Law",
+  "citation_ar": "قانون شركات المساهمة وشركات التوصية بالأسهم والشركات ذات المسئولية المحدودة رقم 159 لسنة 1981",
+  "kind": "law",
+  "number": "159",
+  "year": 1981,
+  "status": "in force",
+  "publisher": "Official Gazette",
+  "source_url": "https://www.eta.gov.eg/sites/default/files/2024-10/law-159-1981.pdf",
+  "retrieved_at": "2026-12-11",
+  "extract": "ocr"
+ },
+ {
+  "id": "constitution-2019",
+  "title_ar": "دستور جمهورية مصر العربية",
+  "title_en": "Constitution of the Arab Republic of Egypt",
+  "citation_ar": "دستور جمهورية مصر العربية الصادر سنة 2014 والمعدل سنة 2019",
+  "kind": "constitution",
+  "number": "",
+  "year": 2019,
+  "status": "in force",
+  "publisher": "Presidency of the Arab Republic of Egypt",
+  "source_url": "https://www.presidency.eg/media/46122/%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-2019.pdf",
+  "retrieved_at": "2026-12-11",
+  "extract": "ocr"
+ },
+ {
+  "id": "civil-code-131-1948",
+  "title_ar": "القانون المدني",
+  "title_en": "Civil Code",
+  "citation_ar": "القانون المدني رقم 131 لسنة 1948",
+  "kind": "law",
+  "number": "131",
+  "year": 1948,
+  "status": "in force",
+  "publisher": "Official Gazette",
+  "source_url": "https://www.eta.gov.eg/sites/default/files/2024-10/law-131-1948.pdf",
+  "retrieved_at": "2026-12-11",
+  "extract": "ocr",
+  "repealed_ranges": [
+   {
+    "from": 54,
+    "to": 80,
+    "page": 5,
+    "quote": "المواد من 54 إلى 80 ملغاة"
+   },
+   {
+    "from": 389,
+    "to": 417,
+    "page": 31,
+    "quote": "المواد من 389 إلى 417 ملغاة"
+   }
+  ]
+ },
+ {
+  "id": "commercial-17-1999",
+  "title_ar": "قانون التجارة",
+  "title_en": "Commercial Code",
+  "citation_ar": "قانون التجارة رقم 17 لسنة 1999",
+  "kind": "law",
+  "number": "17",
+  "year": 1999,
+  "status": "in force",
+  "publisher": "Official Gazette",
+  "source_url": "https://www.eta.gov.eg/sites/default/files/2024-10/law-17-1999.pdf",
+  "retrieved_at": "2026-12-11",
+  "extract": "ocr"
+ },
+ {
+  "id": "labour-14-2025",
+  "title_ar": "قانون العمل",
+  "title_en": "Labour Law",
+  "citation_ar": "قانون العمل رقم 14 لسنة 2025",
+  "kind": "law",
+  "number": "14",
+  "year": 2025,
+  "status": "in force",
+  "publisher": "Ministry of Finance, Arab Republic of Egypt",
+  "source_url": "https://media.mof.gov.eg/mof-prd/qanwn_aleml_2025_14_f8e36d8b4f.pdf",
+  "retrieved_at": "2026-12-11",
+  "extract": "ocr",
+  "sha256": "2184f05345a07c90d8fb43bb996927ab952fe45a34a1cac2b26f7e1e331601b7"
+ }
+]
