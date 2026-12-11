@@ -17,7 +17,6 @@ import argparse
 import json
 import re
 import subprocess
-from collections import Counter
 import sys
 from pathlib import Path
 

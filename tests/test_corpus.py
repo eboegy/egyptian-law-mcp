@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from egyptian_law import Corpus, Instrument, load_corpus
+from egyptian_law import Instrument, load_corpus
 
 SAMPLE = {
     "id": "sample-1-2020",

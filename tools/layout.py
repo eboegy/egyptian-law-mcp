@@ -21,11 +21,10 @@ from __future__ import annotations
 
 import csv
 import io
-import unicodedata
 import re
-import struct
 import subprocess
 import tempfile
+import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -383,9 +382,6 @@ def _read_flow_page(path: Path) -> list[Row]:
     """
     image = inked(path)
     width, height = image.size
-    _, v_rules = rules(image)
-    left_edge = v_rules[0] if v_rules else int(width * 0.03)
-    right_edge = v_rules[-1] if v_rules else int(width * 0.97)
     lines = tsv_lines(image, psm=6)
 
     headings: list[tuple[int, int, Line]] = []
@@ -492,8 +488,6 @@ def read_page(path: Path, pdf: Path | None = None, page: int | None = None, dpi:
     bands = _split_on_blank_runs(image, bands, left_edge, number_left)
     pad = 3
     text_column = image.crop((left_edge + pad, bands[0][0] + pad, number_left - pad, bands[-1][1] - pad))
-    number_column = image.crop((number_left + pad, bands[0][0] + pad, right_edge - pad, bands[-1][1] - pad))
-
     text_lines = tsv_lines(text_column, psm=6)
 
     rows = [Row(top=top, bottom=bottom, number=None, number_raw="", text="") for top, bottom in bands]

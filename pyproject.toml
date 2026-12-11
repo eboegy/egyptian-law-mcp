@@ -41,3 +41,11 @@ addopts = "-q"
 [tool.ruff]
 line-length = 100
 target-version = "py39"
+
+[tool.ruff.lint]
+# Pyflakes and the import order check, plus pycodestyle's real errors. The
+# pyupgrade and refurb families argue about annotations that are correct on
+# every version this supports, and a lint step that argues is a lint step people
+# turn off.
+select = ["E", "F", "I"]
+ignore = ["E501"]

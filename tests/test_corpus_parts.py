@@ -9,8 +9,6 @@ a bare number has to mean.
 
 import json
 
-import pytest
-
 from egyptian_law.corpus import Instrument, load_corpus
 
 
